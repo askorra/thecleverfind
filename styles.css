@@ -10,3 +10,17 @@
 .site-footer{background:#192f26;color:#e9eee9;padding:38px 0 22px}.footer-inner{display:flex;justify-content:space-between;gap:35px;flex-wrap:wrap}.brand-light{color:#fff}.site-footer p{font-size:12px;color:#c4d0c7;max-width:420px}.site-footer a{color:#e9eee9}.footer-links{display:flex;gap:15px;flex-wrap:wrap;align-content:flex-start;font-size:11px}.footer-links a:hover{text-decoration:underline}.copyright{border-top:1px solid #405548;margin-top:24px;padding-top:15px;color:#c4d0c7;font-size:10px}
 @media(max-width:760px){.wrap{width:calc(100% - 32px)}.header-inner{align-items:flex-start;flex-direction:column;gap:17px}nav{gap:12px 18px}.hero-inner{grid-template-columns:1fr;gap:5px;padding-top:55px}.hero h1{font-size:65px}.hero-art{height:270px}.hero-note{width:185px;height:185px}.hero-note strong{font-size:32px}.orbit-one{width:310px;height:220px}.orbit-two{width:245px;height:290px}.hero-stamp{right:4%;bottom:12%}.section{padding:55px 0}.section-head{align-items:flex-start;flex-direction:column}.daily-feature{grid-template-columns:1fr}.daily-image{min-height:245px}.daily-copy{padding:30px 24px}.daily-foot{margin-top:25px}.discovery-wall{grid-template-columns:1fr 1fr;grid-template-rows:250px 210px 185px;gap:10px}.wall-large{grid-column:span 2;grid-row:auto}.wall-tall{grid-column:span 1}.wall-wide{grid-column:span 1}.wall-note{padding:17px}.wall-note p{font-size:21px;margin:8px 0 15px}.wall-caption{left:15px;bottom:15px}.wall-caption strong{font-size:24px}.wall-index{left:14px;top:13px;font-size:8px}.closing-inner{align-items:flex-start;flex-direction:column}.footer-inner{flex-direction:column}.footer-links{gap:12px 16px}}
 @media(max-width:420px){nav{gap:10px 14px}nav a{font-size:11px}.discovery-wall{grid-template-rows:220px 190px 165px}.wall-caption strong{font-size:21px}.wall-note p{font-size:18px}.note-small{font-size:7px}}
+
+
+/* Idea cards — editorial format for independently written Cleverfind ideas */
+.idea-card{max-width:900px;background:#f0eee6;border:1px solid var(--line);margin-top:18px}
+.idea-card-top{display:flex;justify-content:space-between;align-items:center;padding:17px 25px;border-bottom:1px solid #dedacd;color:#8b7959}
+.idea-number{font-size:9px;font-weight:700;letter-spacing:.17em}
+.idea-symbol{font:26px/1 Georgia,serif;color:var(--gold)}
+.idea-card-body{padding:clamp(25px,5vw,48px)}
+.idea-card-body h2{font:600 clamp(29px,4vw,43px)/1.12 "Playfair Display",Georgia,serif;letter-spacing:-.7px;max-width:650px;margin:13px 0 19px;color:var(--green)}
+.idea-card-body p{font-size:14px;line-height:1.8;color:var(--muted);max-width:700px;margin:0 0 14px}
+.idea-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:25px}
+.idea-tags span{padding:6px 10px;border:1px solid #d7d1c2;color:#58675c;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.idea-card-footer{padding:13px 25px;background:#e7e3d7;color:#7c806f;font-size:8px;letter-spacing:.16em}
+@media(max-width:600px){.idea-card-top{padding:14px 18px}.idea-card-body{padding:25px 20px}.idea-card-footer{padding:12px 18px;font-size:7px}}
