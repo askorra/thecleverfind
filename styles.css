@@ -24,3 +24,9 @@
 .idea-tags span{padding:6px 10px;border:1px solid #d7d1c2;color:#58675c;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
 .idea-card-footer{padding:13px 25px;background:#e7e3d7;color:#7c806f;font-size:8px;letter-spacing:.16em}
 @media(max-width:600px){.idea-card-top{padding:14px 18px}.idea-card-body{padding:25px 20px}.idea-card-footer{padding:12px 18px;font-size:7px}}
+
+
+/* Original Cleverfind visual for the expandable cupboard shelf idea */
+.idea-visual{max-width:900px;margin:0 0 22px;background:#f0eee6}
+.idea-visual img{display:block;width:100%;height:auto}
+.idea-visual figcaption{padding:9px 13px;color:#68766d;font-size:10px;letter-spacing:.02em}
