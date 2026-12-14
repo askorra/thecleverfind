@@ -18,7 +18,7 @@ A standalone, static HTML website for the faceless affiliate-discovery brand **T
 
 ## Deployment
 
-This folder is intended to be deployed as its own static site, independently from Askorra. For Netlify, connect the GitHub repository and set the **base directory** to ``; set the publish directory to the publish directory `.` and leave the build command empty.
+This repository is intended to be deployed as its own static site, independently from Askorra. For Netlify, connect this GitHub repository, leave the **base directory** blank, set the **publish directory** to `.`, and leave the build command empty.
 
 ## Before public launch
 
